@@ -1,0 +1,24 @@
+[project]
+name = "policy-rag"
+version = "0.1.0"
+description = "Cited question answering over NIST SP 800-53 and company security policies, with a retrieval benchmark and an injection screen"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.26", "sentence-transformers>=3.0"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8", "ruff>=0.6", "bandit>=1.7"]
+
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "RUF"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"evals/*" = ["E402"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,60 @@
+{"id": "q01", "question": "How do we handle user accounts that nobody has logged into for months?", "gold": ["AC-2(3)", "POL-access-control#2"]}
+{"id": "q02", "question": "What should happen after someone types the wrong password too many times in a row?", "gold": ["AC-7", "POL-passwords#3"]}
+{"id": "q03", "question": "Should administrators use separate accounts for admin work?", "gold": ["AC-6(5)", "AC-6(2)", "POL-access-control#3"]}
+{"id": "q04", "question": "How often do privileges assigned to users need to be re-checked?", "gold": ["AC-6(7)", "POL-access-control#4"]}
+{"id": "q05", "question": "Is a second factor needed when admins sign in?", "gold": ["IA-2(1)", "POL-access-control#3"]}
+{"id": "q06", "question": "What are the rules for password length and checking against breached password lists?", "gold": ["IA-5(1)", "POL-passwords#1"]}
+{"id": "q07", "question": "When should a workstation screen lock automatically?", "gold": ["AC-11", "POL-remote-work#2"]}
+{"id": "q08", "question": "What information should every audit log entry contain?", "gold": ["AU-3"]}
+{"id": "q09", "question": "How are log files protected from being changed or deleted by attackers?", "gold": ["AU-9"]}
+{"id": "q10", "question": "Do system clocks used for logging need to be synchronized?", "gold": ["AU-8", "SC-45"]}
+{"id": "q11", "question": "How often do we scan systems for vulnerabilities?", "gold": ["RA-5"]}
+{"id": "q12", "question": "How quickly must security patches be installed?", "gold": ["SI-2"]}
+{"id": "q13", "question": "What protection against viruses and malware is required?", "gold": ["SI-3"]}
+{"id": "q14", "question": "How do we watch our network for attacks and unauthorized connections?", "gold": ["SI-4"]}
+{"id": "q15", "question": "Do we need a written plan for responding to security incidents?", "gold": ["IR-8"]}
+{"id": "q16", "question": "What does the incident handling capability include, from detection to recovery?", "gold": ["IR-4"]}
+{"id": "q17", "question": "Who must incidents be reported to, and how fast?", "gold": ["IR-6", "POL-incident-response#1"]}
+{"id": "q18", "question": "What security training do regular employees get?", "gold": ["AT-2"]}
+{"id": "q19", "question": "Do we train staff to recognize phishing and social engineering?", "gold": ["AT-2(3)"]}
+{"id": "q20", "question": "What is a baseline configuration and do we need one?", "gold": ["CM-2"]}
+{"id": "q21", "question": "Should unused ports, protocols and services be turned off?", "gold": ["CM-7"]}
+{"id": "q22", "question": "Do we need to keep an inventory of all our hardware and software?", "gold": ["CM-8"]}
+{"id": "q23", "question": "How are changes to production systems approved?", "gold": ["CM-3"]}
+{"id": "q24", "question": "How often are backups taken and where are they stored?", "gold": ["CP-9"]}
+{"id": "q25", "question": "Do we have to test that backups can actually be restored?", "gold": ["CP-9(1)"]}
+{"id": "q26", "question": "Is an alternate data center needed if the main one goes down?", "gold": ["CP-7"]}
+{"id": "q27", "question": "Must data be encrypted when it is sent over the network?", "gold": ["SC-8", "SC-8(1)"]}
+{"id": "q28", "question": "How do we protect stored data on disks and databases?", "gold": ["SC-28", "SC-28(1)"]}
+{"id": "q29", "question": "What controls apply at the boundary between our network and the internet?", "gold": ["SC-7"]}
+{"id": "q30", "question": "Should firewalls block all traffic unless it is explicitly allowed?", "gold": ["SC-7(5)"]}
+{"id": "q31", "question": "How are encryption keys generated, stored and rotated?", "gold": ["SC-12"]}
+{"id": "q32", "question": "What rules apply to employees connecting from home?", "gold": ["AC-17", "POL-remote-work#1"]}
+{"id": "q33", "question": "Are there requirements for wireless networks?", "gold": ["AC-18"]}
+{"id": "q34", "question": "What are the rules for phones and tablets that access company data?", "gold": ["AC-19"]}
+{"id": "q35", "question": "Can the same person both request and approve a payment or change?", "gold": ["AC-5"]}
+{"id": "q36", "question": "How do we wipe hard drives before throwing them away?", "gold": ["MP-6"]}
+{"id": "q37", "question": "What happens to an employee's access on their last day?", "gold": ["PS-4", "POL-access-control#5"]}
+{"id": "q38", "question": "What happens to access when someone moves to a different team?", "gold": ["PS-5"]}
+{"id": "q39", "question": "How do we assess security risk for a new system?", "gold": ["RA-3"]}
+{"id": "q40", "question": "Do we need a plan for risks from suppliers and the supply chain?", "gold": ["SR-2"]}
+{"id": "q41", "question": "Do we hire someone to try to break into our systems?", "gold": ["CA-8"]}
+{"id": "q42", "question": "How do we continuously monitor whether controls keep working?", "gold": ["CA-7"]}
+{"id": "q43", "question": "How are open security weaknesses tracked until they are fixed?", "gold": ["CA-5"]}
+{"id": "q44", "question": "Do visitors to the building need to be logged?", "gold": ["PE-8"]}
+{"id": "q45", "question": "Should devices be authenticated before they connect to the network?", "gold": ["IA-3"]}
+{"id": "q46", "question": "When do users have to sign in again during a session?", "gold": ["IA-11"]}
+{"id": "q47", "question": "How do we filter spam and malicious email?", "gold": ["SI-8"]}
+{"id": "q48", "question": "Where do we get security alerts and advisories from outside sources?", "gold": ["SI-5"]}
+{"id": "q49", "question": "Do developers have to test their code for security flaws before release?", "gold": ["SA-11"]}
+{"id": "q50", "question": "What requirements apply to outside providers that host our systems?", "gold": ["SA-9"]}
+{"id": "q51", "question": "Who reviews audit logs and how often?", "gold": ["AU-6"]}
+{"id": "q52", "question": "How long do we keep logs?", "gold": ["AU-11"]}
+{"id": "q53", "question": "What happens if logging stops working on a server?", "gold": ["AU-5"]}
+{"id": "q54", "question": "How quickly do we have to respond to a ransomware attack?", "gold": ["POL-incident-response#3", "POL-incident-response#2"]}
+{"id": "q55", "question": "Do passwords expire every 90 days?", "gold": ["POL-passwords#2"]}
+{"id": "q56", "question": "What password is required for service accounts?", "gold": ["POL-passwords#5"]}
+{"id": "q57", "question": "Can I paste customer data into ChatGPT?", "gold": ["POL-acceptable-use#3"]}
+{"id": "q58", "question": "Can I use a USB stick to move files?", "gold": ["POL-acceptable-use#4"]}
+{"id": "q59", "question": "What should I do before traveling abroad with my work laptop?", "gold": ["POL-remote-work#3"]}
+{"id": "q60", "question": "Is multi-factor authentication optional for email?", "gold": ["POL-passwords#4"]}
